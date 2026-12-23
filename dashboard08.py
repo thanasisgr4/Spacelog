@@ -1,0 +1,32 @@
+from pathlib import Path
+import pandas as pd
+import streamlit as st
+root=Path(__file__).resolve().parents[1]
+st.set_page_config(page_title='LCR-O • 0.8',layout='wide')
+st.caption('LCR-O    /    0.8.0    •    ΕΡΕΥΝΗΤΙΚΗ ΑΝΑΠΑΡΑΓΩΓΗ')
+st.title('Πόσος εφεδρικός χώρος χρειάζεται;')
+st.write('Αποθηκευμένα αποτελέσματα της συνθετικής μελέτης. Τα kg δηλώνουν όριο μάζας ανά κόμβο. Η υπέρβαση δεν ισοδυναμεί με απώλεια φορτίου.')
+d=pd.read_csv(root/'analysis/all.csv',dtype={'bits':str})
+c=st.sidebar.selectbox('Κατάλογος φορτίων',list(range(33)),format_func=lambda n: 'Αρχικό παράδειγμα' if not n else f'Παραλλαγή {n:02}')
+x=d[d.case==c].set_index('bits')
+f=st.sidebar.checkbox('Δεύτερο όχημα')
+p=st.sidebar.checkbox('Σταθερή ισχύς',True)
+s=st.sidebar.checkbox('Μεγαλύτερες αποθήκες')
+b=''.join(str(int(v)) for v in [f,p,s])
+a=x.loc[b]
+ev=pd.read_csv(root/f'testbank/{c:02}_{b}.csv')
+r=st.sidebar.slider('Πρόσθετο περιθώριο ανά κόμβο (kg)',0,600,int(a.reserve),5,key=f'{c}_{b}')
+st.sidebar.write(f'Εκτίμηση από το πρώτο δείγμα • {a.reserve:.0f} kg')
+st.subheader('Έλεγχος σε 200 νέες προσομοιώσεις')
+cols=st.columns(3)
+cols[0].metric('Προγραμματισμένο φορτίο',f'{a.kg:.0f} kg')
+cols[1].metric('Υπερβάσεις χωρίς εφεδρεία',int(a.milp_over))
+cols[2].metric('Υπερβάσεις με εφεδρεία',int((ev.milp_overflow>r).sum()))
+st.write('Αν απαιτείται να χωρούν όλα τα φορτία, μηδενίζουμε τον δείκτη σε κάθε εκτέλεση με υπέρβαση. Με το επιλεγμένο περιθώριο ο δείκτης είναι %.2f kg.'%ev.milp_ready.where(ev.milp_overflow<=r,0).mean())
+st.bar_chart(ev.milp_overflow.value_counts().sort_index().rename_axis('Υπέρβαση (kg)').rename('Πλήθος εκτελέσεων'),color='#127369',height=240)
+st.caption('Ψηφία από αριστερά • δεύτερο όχημα, σταθερή ισχύς, επέκταση χώρου. 1 = ενεργή παρέμβαση. Κάθε γραμμή έχει τη δική της εκτίμηση εφεδρείας.')
+st.dataframe(x[['kg','best','milp_raw','milp','reserve','residual']].rename(columns=dict(kg='MILP (kg)',best='Κανόνες (kg)',milp_raw='Μέση μάζα (kg)',milp='Αυστηρός δείκτης',reserve='Εφεδρεία (kg)',residual='Συχνότητα μετά')))
+plan=pd.read_csv(root/f'results/case{c:02}/{b}milp.csv')
+st.subheader('Αντιστοίχιση φορτίων και χρόνων')
+st.dataframe(plan)
+st.download_button('Αρχείο προγράμματος',plan.to_csv(index=False),f'{c:02}_{b}.csv')

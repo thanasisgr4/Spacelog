@@ -1,0 +1,2430 @@
+{
+  "window_rc_hw": [
+    1536,
+    1536,
+    128,
+    128
+  ],
+  "layers": {
+    "surf": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_surf.tif",
+      "window_sha256": "1cba689b378518914613d55012632b6e5b15bf0506cf35ccef229ccacecde77e",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ],
+      "file_sha256": "3ba7b97cb00a2bcf21189c3aeb535f65afc21207154ab9f0d43c5bdc1f7e747e"
+    },
+    "slp": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_slp.tif",
+      "window_sha256": "2608be8958a22d1c0fc2acb20270b8103d888d777d12616312c15061f31022f8",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ],
+      "file_sha256": "3a90035a4946b4a04b7332c52f0b2b1cff71648bd8c105e14d8a7e15c6bcfe8e"
+    },
+    "slperr": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_slperr.tif",
+      "window_sha256": "d452e9c6a1a4eb278a5b48390e8fbeab9d180e8049b20d8bf87fa18299b9184d",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ],
+      "file_sha256": "52bc3b239f61605e6bb98bab6d6b17acd22389c59e57336862157f2fbd643a33"
+    },
+    "toterr": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_toterr.tif",
+      "window_sha256": "2738fc15c1368bf5f2e03b66a7f24d647387639b0163d514b5df3e451c7c2e14",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ],
+      "file_sha256": "cf2cf52f52d2aa51e60d058010d10b0ebfb1d3e920f5a2b9a46eb6c51054ab1c"
+    },
+    "ldec": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_ldec.tif",
+      "window_sha256": "848006fde78bc788cd11d641f4516788adb9cc62eec4cafb3992a3905a2e139c",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ],
+      "file_sha256": "16d6ed21020ad48fa71d94e7437492acf5bf04118f52bcd292f57f22ead4cd23"
+    },
+    "0001_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0001_err.tif",
+      "window_sha256": "d4a30d868b868b956ca682753387d42432a450b46e4cd360c0492e0539fd299c",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0002_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0002_err.tif",
+      "window_sha256": "23f51178fb995a8829a98bbf386b010cb09e38dafe6cb881395d0756f7415f59",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0003_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0003_err.tif",
+      "window_sha256": "fef5f15b97237b27042dbdfd5e39861666e71420ea47cb258d9f08383fbdf52f",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0004_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0004_err.tif",
+      "window_sha256": "c7f2a0ea730d7d1cf5002f4a7cb28668d6a4a6a6d91956acf5e0c006a7fb9a6b",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0005_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0005_err.tif",
+      "window_sha256": "9c2b3a94f90d969a394916a7b582d4e02d72f98c8c6c63f738f2955b24cd3c6a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0006_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0006_err.tif",
+      "window_sha256": "6126faf2e7c80621b48dde9c6299760ec01a526c646250a59727b4792eb6b6e3",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0007_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0007_err.tif",
+      "window_sha256": "d3730a74526b8cc8735d792348d9dff6c8a1ac4854ace1e1a623e6fb54607316",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0008_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0008_err.tif",
+      "window_sha256": "7c7b1e6e9cd1f84f538a38e0217ee4f5128c4d4421289978bc5b233a89482eef",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0009_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0009_err.tif",
+      "window_sha256": "fa38509ab707ec99d27a4d561c41a024eecd577752616dc69e4d1724f92f1a4e",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0010_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0010_err.tif",
+      "window_sha256": "dd943f6c7a84c5212834e3f944224fcabc431f5529bd16b3f507207e8660f0f7",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0011_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0011_err.tif",
+      "window_sha256": "06701385f6c8f6d50ade9c7cf17844ed142c377057651750a2be7577346ae618",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0012_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0012_err.tif",
+      "window_sha256": "887741c1f8cc4a74872b3d5a270e13f5501e3c8bf71f87deb07012d0223c7015",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0013_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0013_err.tif",
+      "window_sha256": "6a69c7530965a08d2cf851207fbd1d686d6438a4374708f6f8bd00865fabe3a6",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0014_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0014_err.tif",
+      "window_sha256": "c8cac9115ec297c07a38e71ebf2c8470947efa302f0c7c55a018df815b62f44c",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0015_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0015_err.tif",
+      "window_sha256": "010b225aab013d1925e3b79a749d1915710c65d3f10c5e293dcfa0f621b1535e",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0016_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0016_err.tif",
+      "window_sha256": "edb10ee2edc5b2d69f03d6fa4353408324da4876ded9acdda7ddfd976c0d5bd1",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0017_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0017_err.tif",
+      "window_sha256": "18e6220c850f0d032a0f61048a39fde014bf4b47257950536d55c75431f78ed0",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0018_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0018_err.tif",
+      "window_sha256": "feae4bf3de0fbd76f53a42f4d026ac17ec59d3b430c4705abb43c93cfa6d8481",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0019_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0019_err.tif",
+      "window_sha256": "4cb2c502a75d93d742d9f49ad5851ae574a61a3bc47c400d08645cb8b67c9602",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0020_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0020_err.tif",
+      "window_sha256": "0567388ca231aae81e2b06a3ad53691024f1a1212cba89f3c201041e3f088b64",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0021_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0021_err.tif",
+      "window_sha256": "0f85fe16a4cceffe59daf5deb6fd2d58374fcc7502a5231108fc46b788cef025",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0022_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0022_err.tif",
+      "window_sha256": "dc2896379cd81085f003b05e361982ec4eccf722ea7dcaefb41c490865d24d7e",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0023_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0023_err.tif",
+      "window_sha256": "352cf70b36d0e80b68c5d50eeeff13136199423c84b8621376a7dc4626545532",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0024_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0024_err.tif",
+      "window_sha256": "249d4a3a20a5644d8ad2bfe1995c72169062081caa1e83b57d44d063de3e19b1",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0025_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0025_err.tif",
+      "window_sha256": "b63b9ec5b2d267d45c94b96c0c7fd6f18f80ba4eb5244cf40b5a0c7f7bdbdf8b",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0026_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0026_err.tif",
+      "window_sha256": "0afb64f74155be01f6b26061731506e9d06a7756c59b4bec31cf225c4170a6b6",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0027_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0027_err.tif",
+      "window_sha256": "bd0c41cc565eac821ed2f2a876aa779b132ccae6e7da1a4c74b877eea0a05008",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0028_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0028_err.tif",
+      "window_sha256": "de6600887138340f13c07436e4439ee68e20835d69da5795d1ef79c0d0198f73",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0029_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0029_err.tif",
+      "window_sha256": "93a498b5785d17ae01256bb439d70e0d1b8bbced2b147dee9d0d488e05657a4d",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0030_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0030_err.tif",
+      "window_sha256": "b3eec28a6c050f3ccec3bafd9bb22a773bea4210938b53a200ca56afe6b3eeaf",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0031_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0031_err.tif",
+      "window_sha256": "4f1da031b5384f53093eb786900c8e5bd3805f23b06e8133e7739b667934825b",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0032_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0032_err.tif",
+      "window_sha256": "e4894e7934daefa724a27b99485255ec76622a7eeda17348df6bbb818792f39a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0033_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0033_err.tif",
+      "window_sha256": "fc33343c72a6f1d78c93293f4972841d81b29d148cd5e12dbef0613d0c61c445",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0034_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0034_err.tif",
+      "window_sha256": "e7758e229f5048debd9e8c8d54c42c68a580e8cec8f17c731fca2f9466119725",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0035_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0035_err.tif",
+      "window_sha256": "2d4a5a9bcd8d612d1dc4fde3231b7e9a14a6fb107e0c201c8d63f3a9b1dcc38a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0036_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0036_err.tif",
+      "window_sha256": "70bfd9621b41876c59e5c6a190292e94ed84ca839dd7c991b316b625ad2cd152",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0037_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0037_err.tif",
+      "window_sha256": "e823f7ca13f5ce9b3f91ddd30473cc87f9c1fe16767bd9c1978c756969419b5c",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0038_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0038_err.tif",
+      "window_sha256": "b0834e6a5f107e46384f7879cf635e1c62a4f30b567265bb6d284a087a4d34f0",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0039_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0039_err.tif",
+      "window_sha256": "a191eda854ed664eb8f1fb9417f08eecaebecb528270222cde414e6bedb1b52a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0040_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0040_err.tif",
+      "window_sha256": "d8f708c6fae4fef4697ba9d9aced54eb1dda5ccd05bbdfdcf433ee553f996bb5",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0041_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0041_err.tif",
+      "window_sha256": "b2c1cdb4f02a1adfaa084a0be074d480c2c37db2c3070c3c7cb7e342bdd80230",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0042_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0042_err.tif",
+      "window_sha256": "5ddfe3886bc6f23d7a12e85518171e0fc7b64ee65a9c401a1a539e26379ace77",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0043_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0043_err.tif",
+      "window_sha256": "d6526b4e5cecd318cece872d52f9811238a9e2c8c78021997808dacfcc8b987c",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0044_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0044_err.tif",
+      "window_sha256": "b415e991b9f2c7292796245765e61a528ed1e36cf8d1956825526723fa98d482",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0045_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0045_err.tif",
+      "window_sha256": "2b336f40994348ec1f95ef1c839971c4fb1c5f90406148d04a3de990d642631d",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0046_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0046_err.tif",
+      "window_sha256": "3a4faca097deea0c0b4726340376ca371f5dfefd59d17dce598a3c57f73be81f",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0047_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0047_err.tif",
+      "window_sha256": "4db5600a548bae1f25c386641d1ada4b5669cf62d688d4d165d4ad9463239420",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0048_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0048_err.tif",
+      "window_sha256": "e27799271e657f31a8a5677a7e1fc4a2486bc4cf8af8a3408df3ad6eb36d042f",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0049_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0049_err.tif",
+      "window_sha256": "ebdca13b2f080def01e102b9e69b318bec3b3932d8b3c19a2c26603fdeb96aee",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0050_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0050_err.tif",
+      "window_sha256": "c93464c4653202ec5129e88d8b36823aa651828db3d82fa2188665c920cf1ee3",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0051_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0051_err.tif",
+      "window_sha256": "3e2a9ae08cc8dc61e9a41687c70591ca516f61259fa44e0a37841431c26ec72f",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0052_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0052_err.tif",
+      "window_sha256": "0b934d410439507c7167914d678606103a8e6ccbe175d1fdc3b53a90e15bf61c",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0053_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0053_err.tif",
+      "window_sha256": "05fd0d5021c756799eb48db05af518baaf12e6752f1c6d8f71b1204cdb15664a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0054_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0054_err.tif",
+      "window_sha256": "25a0e099a85264a196078e5a25e1d93c9f48a33f6c14273d7793183a69590020",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0055_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0055_err.tif",
+      "window_sha256": "1f07d175bd0463e6af5e51b3e5100cd6584e7e4cc942ec9cd35f42914f997f90",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0056_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0056_err.tif",
+      "window_sha256": "298da04f7b0a93b8efee5de286e3d71745606472c06c73447e2ff0676969abe9",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0057_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0057_err.tif",
+      "window_sha256": "2079977a9c3ff848a38155e09780e006a03df11ddefef4be753d64f229fcb1dc",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0058_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0058_err.tif",
+      "window_sha256": "a429e554a5ba6b1e9986b49c1ba4b9ffc8944ce23f78d835518c9a3dbbe8d69e",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0059_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0059_err.tif",
+      "window_sha256": "1ba6357843d210d3fb1c7a831635290a91dccd7d07ad80d9bd12f1619b5a64e4",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0060_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0060_err.tif",
+      "window_sha256": "b629da31ab676f0de569c972e780d8fa4ac1f631c638ebab5b0ea75614862823",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0061_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0061_err.tif",
+      "window_sha256": "60c62cce2c762096ab8428a9ca05d78354ac7ce72f18d4bfd5fe3bfc8ae45e91",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0062_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0062_err.tif",
+      "window_sha256": "fc0f77174f384d681da0f7a0a4a676d9d5957ecc135b736274952901b91a17bf",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0063_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0063_err.tif",
+      "window_sha256": "64816a26f9b5f844a224deaa192bedaa0977339aa19df3c1bd1a074e17481542",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0064_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0064_err.tif",
+      "window_sha256": "9cfb33e011ebdc06027410c8adfae96cf117eddf364078d21e5a7645d944e98d",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0065_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0065_err.tif",
+      "window_sha256": "39052314edb472fa8642e4ce2da20d3a67dd7c4102762ea05b4ad35c5ce65831",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0066_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0066_err.tif",
+      "window_sha256": "ae2932889e118778b3e2033b10356316e4978f7c4e58f53c77a2134fb53acdfc",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0067_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0067_err.tif",
+      "window_sha256": "84f9e077ccf9607838cbd07f7c1e94ba1ae9513c4415c55eecd15c1c63e29787",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0068_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0068_err.tif",
+      "window_sha256": "73c306edf033f90d6628f6178109b7e095dd02a5c2d872b535cd6cba81549bed",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0069_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0069_err.tif",
+      "window_sha256": "2047c6e440d9c08a8069d33a8af98b7fcb32614cc9d89418513fb57a6f840109",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0070_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0070_err.tif",
+      "window_sha256": "9d03a694c89f9fce8e5e07bb4ec4f68037b5de66e3848ad438efcf41a66916f7",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0071_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0071_err.tif",
+      "window_sha256": "d78dd18b04055ccf74478f51f62784bf6e97a7ccdd170f5a791ef5e9b5500cc3",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0072_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0072_err.tif",
+      "window_sha256": "dced9308b850b70207e78f4d4855f16ff811088303af75ee47e55824827f3488",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0073_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0073_err.tif",
+      "window_sha256": "5e0b24fdb6f97406730bf293d0a25de5743a5ede0a89a8c28b331f15d8801dd8",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0074_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0074_err.tif",
+      "window_sha256": "a0f6a050a4381edc64048d0c900683bb822a627bebeba365a687adf6f7dea39d",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0075_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0075_err.tif",
+      "window_sha256": "68a4834cfecbbea64d675b0c062a2e979870bf0e2d65f37aca32fc3e270f56d3",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0076_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0076_err.tif",
+      "window_sha256": "ff7d6454c5819cc3fd269513beb2cd1ef5e773c43551eb22cfc8e990faa6b1c3",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0077_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0077_err.tif",
+      "window_sha256": "2b013cc60de4adcb44bf639347c5cb887602f4218a1f8437b28144e63d29f110",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0078_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0078_err.tif",
+      "window_sha256": "86392eced6890663177337188992649b679b497d99dbfbdc8a948ca8675051b5",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0079_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0079_err.tif",
+      "window_sha256": "1d23ce9155133a20cf99683f69cf6f53cca0822843d9cc0750e30c2ec64c09bd",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0080_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0080_err.tif",
+      "window_sha256": "1b0447d9ea1f83c6d013050026c95c8acb4506ea348b35d4057b0620a58119f3",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0081_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0081_err.tif",
+      "window_sha256": "8753339f8c67eeee371a92897b050e669a1df61f7e41074f9a738b3713c60370",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0082_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0082_err.tif",
+      "window_sha256": "a7b48fccffac6fbd987bc4ea4b6a99a8f68c50b19bdd2cea17ed178696d0400d",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0083_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0083_err.tif",
+      "window_sha256": "b580d1210a62860135fae8ef72ac2183944d825016a571e4a5de00cd15491bdd",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0084_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0084_err.tif",
+      "window_sha256": "deb9269b11d8d4f3bd5315948b4410b4e34b227ecaa7f57f9cc23ba4c4e4460b",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0085_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0085_err.tif",
+      "window_sha256": "23e3a4c4c7e8c76e89430e035d8cb34b75043edd9df71ea77888154937a32536",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0086_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0086_err.tif",
+      "window_sha256": "6e4334531d469b1af62afd78743f7267e82e1828f58aa768300686c502dc36bc",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0087_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0087_err.tif",
+      "window_sha256": "db9d923d7222d019d1aacddd31e6ddb7c90ce937dfa736d0953d0793facb0c1e",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0088_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0088_err.tif",
+      "window_sha256": "975c4b2953e35e7d7b587bfd084f8ff078ec05ccb07ad5d3861cffa31721ab7a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0089_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0089_err.tif",
+      "window_sha256": "7f6bee7e2bc79cc58a82b5a4ba3c09d6eb848528e777151e70f5d7b6672ec77a",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0090_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0090_err.tif",
+      "window_sha256": "03a90747b8301a3c2ca3cf1194192041822d420684b94b6b78ee4818d360e902",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0091_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0091_err.tif",
+      "window_sha256": "b328d460bb77eef9937b15bb434d3c32d174d01239ce8ebdd9d3d3408e48d867",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0092_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0092_err.tif",
+      "window_sha256": "bcd18020bf545077d9eb00cff00a6691ce5de7bb3556b7431af13bc5aa1eaee1",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0093_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0093_err.tif",
+      "window_sha256": "729ffb2d02b06a650d75b90705573c974205675c282d0deeb2336c4a7664dfe6",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0094_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0094_err.tif",
+      "window_sha256": "b89e2a78f6b7a895443878d8ff62fba33a0fa74e79b4f169adc174da56557639",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0095_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0095_err.tif",
+      "window_sha256": "e8679019474fc67a590c2553b32e5d5dd0ae47acde5c163da4bec86275035c5b",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0096_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0096_err.tif",
+      "window_sha256": "1da30c7f9a6bec27ae4d0be134b7ed7a5b838d717b9415f5ded6a92c62500504",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0097_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0097_err.tif",
+      "window_sha256": "c2fc3632ae61ea7195e2862b3fd46bdcfce3b593320cb5a50c5734dfc79369df",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0098_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0098_err.tif",
+      "window_sha256": "06d71efe6949afe57787ae2501c054acc7006f007872a30a3ed6f881dcdfb0d5",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0099_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0099_err.tif",
+      "window_sha256": "fc710f32ff5c07f0da6f10cb5f2cfc078dd1b751d65c1fe2f38b58ed8360ac2b",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    },
+    "0100_err": {
+      "url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Clones/Site01_final_adj_5mpp_0100_err.tif",
+      "window_sha256": "b35c74d59da115fdcacd693532b0c3e3a5a88138d9b381aab14af9a311b7d816",
+      "crs": {
+        "proj": "stere",
+        "lat_0": -90,
+        "lat_ts": -90,
+        "lon_0": 0,
+        "x_0": 0,
+        "y_0": 0,
+        "R": 1737400,
+        "units": "m",
+        "no_defs": true
+      },
+      "affine": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0
+      ]
+    }
+  }
+}

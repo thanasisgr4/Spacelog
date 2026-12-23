@@ -1,0 +1,30 @@
+{
+  "scenario": {
+    "horizon_h": 120,
+    "objective": "mass",
+    "energy_budget_kwh": null,
+    "time_step_h": 2,
+    "rover_count": 1,
+    "rover_capacity_kg": 600.0,
+    "rover_speed_kmh": 1.2,
+    "turnaround_h": 3.0,
+    "staging_capacity_kg": 500.0,
+    "destination_capacity_kg_per_node": 450.0,
+    "staging_power_normal_kw": 0.1,
+    "staging_power_reduced_kw": 0.025,
+    "destination_power_normal_kw": 0.14,
+    "destination_power_reduced_kw": 0.035,
+    "power_reduction_start_h": 24,
+    "power_reduction_duration_h": 48,
+    "transport_kwh_per_tonne_km": 0.7,
+    "route_risk_weight_kwh_equiv": 0.0,
+    "max_slope_deg": 15.0,
+    "require_confidence_feasibility": false,
+    "solver_time_limit_s": 30.0
+  },
+  "fault": 0.04,
+  "seed": 701,
+  "n": 500,
+  "outage": 0.15,
+  "terrain": false
+}

@@ -1,0 +1,7 @@
+cargo_id,destination,mass_kg,priority,release_h,use_h,max_unpowered_h,conditioning_stage_kw,conditioning_destination_kw,start_row,start_col,goal_row,goal_col
+LIFE-SUPPORT-FILTERS,Habitat,120,5,0,28,18,0.04,0.04,48,7,20,107
+COMMS-ELECTRONICS,Comms Node,80,5,0,28,120,0.0,0.0,48,7,36,108
+SCIENCE-SAMPLE-UNIT,Science Site,45,2,0,34,20,0.1,0.1,48,7,57,109
+ROVER-SPARES,Maintenance Bay,180,4,24,66,30,0.06,0.06,48,7,73,106
+WATER-PROCESSING-KIT,ISRU Site,260,4,24,74,16,0.04,0.04,48,7,28,91
+STRUCTURAL-KIT,Habitat,420,3,48,108,48,0.1,0.1,48,7,20,107
